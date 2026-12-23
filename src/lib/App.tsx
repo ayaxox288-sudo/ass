@@ -346,7 +346,3 @@ export default function App() {
     </main>
   );
 }
-git status
-git add src/components/LinkDetails.tsx
-git commit -m "fix: remove stray git commands from LinkDetails"
-git push
