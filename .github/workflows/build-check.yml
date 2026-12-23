@@ -1,0 +1,51 @@
+name
+:
+Build & Export Check
+
+Copy path
+
+on
+:
+
+Copy path
+
+push
+:
+
+Copy path
+
+branches
+:
+عنصر واحد
+
+Copy path
+
+pull_request
+:
+
+Copy path
+
+branches
+:
+عنصر واحد
+
+Copy path
+
+jobs
+:
+
+Copy path
+
+check
+:
+
+Copy path
+runs-on
+:
+ubuntu-latest
+
+Copy path
+
+steps
+:
+‫5 عناصر
