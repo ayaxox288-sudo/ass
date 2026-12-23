@@ -1,6 +1,11 @@
 {
 
 Copy path
+$schema
+:
+"https://openapi.vercel.sh/vercel.json"
+
+Copy path
 
 rewrites
 :
