@@ -176,3 +176,7 @@ export async function deleteAdminUser(userId: string) {
   if (error) throw error;
   return data as { ok: boolean };
 }
+
+supabase login
+supabase link --project-ref lmufidmniriahqfrirlt
+supabase functions deploy admin-users --no-verify-jwt
