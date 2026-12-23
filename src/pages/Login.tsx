@@ -89,7 +89,7 @@ export default function Login({ onSignedIn }: Props) {
 
         <form
           onSubmit={handleSubmit}
-          className="rounded-2xl bg-slate-900/70 border border-slate-800 backdrop-blur p-6 space-y-4"
+          className="relative -left-[9px] -top-1 rounded-2xl bg-slate-900/70 border border-slate-800 backdrop-blur p-6 space-y-4"
         >
           <div>
             <label className="block text-sm font-medium text-slate-300 mb-1.5">
