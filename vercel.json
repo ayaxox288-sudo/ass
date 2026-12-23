@@ -1,4 +1,23 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
-}
-3. src/lib/supabase.ts
+
+Copy path
+
+rewrites
+:
+[
+
+Copy path
+
+0
+:
+{
+
+Copy path
+source
+:
+"/(.*)"
+
+Copy path
+destination
+:
+"/index.html"
